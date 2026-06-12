@@ -23,7 +23,7 @@ dependencies {
 
 intellijPlatform {
     pluginConfiguration {
-        name.set("TerminalAIPlugin")
+        name.set("OpenOpencode")
         ideaVersion {
             sinceBuild.set("242")
             untilBuild.set(provider { null })
