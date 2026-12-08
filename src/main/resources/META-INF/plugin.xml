@@ -12,6 +12,10 @@
 
     <depends>com.intellij.modules.platform</depends>
 
+    <extensions defaultExtensionNs="com.intellij">
+        <notificationGroup id="TerminalAI.Launcher" displayType="BALLOON"/>
+    </extensions>
+
     <actions>
         <group id="TerminalAI.OpenProjectGroup" text="打开于" description="Open project with terminal AI tools">
             <add-to-group group-id="ProjectViewPopupMenu" anchor="last"/>

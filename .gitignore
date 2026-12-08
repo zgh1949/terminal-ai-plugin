@@ -18,6 +18,7 @@ local.properties
 .gradle/
 .vscode/
 build/
+.intellijPlatform/
 tmp/
 *.tmp
 *.bak
